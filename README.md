@@ -1,2 +1,2 @@
 # My-First-Project
-My first programming project
+My first programming project (Mini Terminal)
